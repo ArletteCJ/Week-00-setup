@@ -27,9 +27,30 @@ def main():
         Python version: 3.12.4 (main, ...)
         Today's date: 2026-12-09
     """
-    # TODO: print your name, sys.version, and today's date (date.today()).
-    raise NotImplementedError
+    # TODO: Arlette Cayo, 3.14.11, and today's date (2026-12-10).
+    print("Name: Arlette Cayo")
+    print(f"Python version: {sys.version}")
+    print(f"Today's date: {date.today()}")
+
 
 
 if __name__ == "__main__":
     main()
+
+
+def add_numbers(numbers):
+    total = 0  
+    
+    for number in numbers:
+        total = total + number
+        
+    return total
+
+
+my_numbers = [1, 2, 3, 4, 5]
+
+result = add_numbers(my_numbers)
+
+print("The total is:", result)
+
+    
